@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive To-Do List</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Link JS -->
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="app" role="application" aria-label="To Do App">
+    <header>
+      <div class="logo">TD</div>
+      <div>
+        <h1>To-Do (mobile)</h1>
+        <p class="small">Add tasks, mark done, edit, and save</p>
+      </div>
+    </header>
+
+    <form class="add" id="addForm" autocomplete="off">
+      <input id="taskInput" class="task-input" type="text" placeholder="Add new task..." required />
+      <button class="add-btn" type="submit">+</button>
+    </form>
+
+    <div class="controls">
+      <div>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <button class="clear-completed">Clear completed</button>
+    </div>
+
+    <div class="list" id="taskList"></div>
+
+    <footer>
+      <div class="meta"><span id="count">0</span> tasks</div>
+      <div class="meta"><small class="small">Saved locally</small></div>
+    </footer>
+  </div>
+</body>
+</html>
